@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.blend1
+*.tmp.glb
+.vscode/
+.idea/
+
