@@ -58,6 +58,23 @@ The imported collection should remain upright/grounded. If you need to convert
 the model to Time Stranger `.geom`, use this importer as the clean Blender-side
 source and do the Time Stranger material/export work separately.
 
+## CI Package
+
+GitHub Actions validates the Python syntax and builds an installable addon zip
+on every push and pull request:
+
+```text
+next_order_importer.zip
+```
+
+Download it from the workflow artifact, then install that zip in Blender through:
+
+```text
+Edit > Preferences > Add-ons > Install...
+```
+
+Tagged releases named like `v1.0.0` also attach the zip to the GitHub Release.
+
 ## Why This Exists
 
 Next Order GLBs and New Century GLBs are both Unity-origin files, but their
