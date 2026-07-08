@@ -263,7 +263,7 @@ def bake_cubicspline_samplers(gltf, binary, fps=30.0):
 
     if baked:
         extras = gltf.setdefault("asset", {}).setdefault("extras", {})
-        extras["next_order_tool"] = {
+        extras["next_order_importer"] = {
             "cubicspline_bake": {
                 "fps": float(fps),
                 "samplers": baked,
@@ -366,7 +366,7 @@ def import_next_order_glb(context, filepath, bake_cubic=True, collection_name=""
 
     collection["NextOrder_source_glb"] = bpy.path.abspath(filepath)
     collection["NextOrder_cubicspline_baked_samplers"] = int(baked)
-    collection["NextOrder_importer"] = "Next Order Tool"
+    collection["NextOrder_importer"] = "Next Order Importer"
     hidden_helpers = _hide_common_helpers(new_objects) if hide_helpers else []
     if hidden_helpers:
         collection["NextOrder_hidden_helpers"] = ",".join(hidden_helpers)

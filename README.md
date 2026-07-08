@@ -1,4 +1,4 @@
-# Next Order Tool
+# Next Order Importer
 
 Standalone Blender addon for importing Digimon World: Next Order `model.glb`
 files exported by the local Next Order extractor.
@@ -21,7 +21,7 @@ This addon keeps the Next Order GLB convention intact:
 
 ## Install
 
-Copy or symlink the `next_order_tool` folder into Blender's addon directory, or
+Copy or symlink the `next_order_importer` folder into Blender's addon directory, or
 install the repository as a zip from Blender:
 
 ```text
@@ -31,7 +31,7 @@ Edit > Preferences > Add-ons > Install...
 Enable:
 
 ```text
-Import-Export: Next Order Tool
+Import-Export: Next Order Importer
 ```
 
 ## Usage

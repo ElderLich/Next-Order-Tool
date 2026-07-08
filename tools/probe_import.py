@@ -8,15 +8,15 @@ def main():
         raise SystemExit("usage: blender --background --python tools/probe_import.py -- ADDON_PARENT model.glb")
     addon_parent, glb_path = sys.argv[sys.argv.index("--") + 1: sys.argv.index("--") + 3]
     sys.path.insert(0, addon_parent)
-    import next_order_tool
+    import next_order_importer
 
     try:
-        next_order_tool.register()
+        next_order_importer.register()
     except ValueError as exc:
         if "already registered" not in str(exc):
             raise
 
-    from next_order_tool.importer import import_next_order_glb
+    from next_order_importer.importer import import_next_order_glb
 
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete()

@@ -1,5 +1,5 @@
 bl_info = {
-    "name": "Next Order Tool",
+    "name": "Next Order Importer",
     "author": "Codex, Shanalotte",
     "version": (0, 1, 0),
     "blender": (4, 5, 0),
@@ -34,4 +34,3 @@ def unregister():
     bpy.types.TOPBAR_MT_file_import.remove(menu_import_next_order)
     for cls in reversed(classes):
         bpy.utils.unregister_class(cls)
-
